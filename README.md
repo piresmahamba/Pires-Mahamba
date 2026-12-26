@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./225165031_1724828604571301_7067582388452406771_n.jpg" alt="Portrait de Pirès Mahamba" width="220" />
+</p>
+
 # Pirès Mahamba
 
 **Pirès Mahamba**, né le **12 janvier 2002 à Lubumbashi** (République démocratique du Congo), est un acteur de cinéma congolais. Actif dans l'industrie cinématographique depuis **2017** et indépendant depuis le **1er juin 2025**, il s'impose comme l'un des meilleurs acteurs de sa génération sur la scène cinématographique congolaise.
@@ -17,11 +21,9 @@ Le **1er juin 2025**, il choisit d'évoluer comme acteur indépendant afin d'él
 ### Consécration en festivals (2026)
 L'année 2026 marque une visibilité accrue de son travail à l'écran, portée par des projets salués en festivals : *LUSANZO* (GREUP, réalisé par Costanza Nyembo), primé au Festival International KIDOGO KIDOGO (2e Prix) et au Festival Paradox (Meilleur film / Top Film Académie), ainsi que *MBWARAGE* (INSPIR FILMS, réalisé par NicePatrice), distingué à plusieurs reprises (dont un 3e trophée présenté en juillet 2026 et une présentation au FESCILU MAADINI en avril 2026). Sur le plan des longs-métrages et séries, il tient les rôles principaux de JOHN dans *BORDERLINE* (INSPIR FILMS, réalisé par NicePatrice, avant-première au Centre d'art ORION le 27 septembre 2026) et d'AGENT FOX dans *DÉLIT* (DOÏKAT PROD, réalisé par Dodo Kapend, tournage principal achevé en octobre 2026).
 
----
-
 ## Fiche signalétique
 
-| Champ | Information |
+| Champ | Détails |
 | :--- | :--- |
 | **Nom** | Pirès Mahamba |
 | **Naissance** | 12 janvier 2002, Lubumbashi (RDC) |
@@ -32,8 +34,6 @@ L'année 2026 marque une visibilité accrue de son travail à l'écran, portée 
 | **Devise** | *« L'excellence exige l'exigence. »* |
 | **Communauté** | Fondateur de PMT LE PATRÉON |
 | **Réseaux officiels** | Actif sur Facebook et Instagram (Pirès Mahamba) |
-
----
 
 ## Filmographie sélective
 
@@ -46,27 +46,17 @@ L'année 2026 marque une visibilité accrue de son travail à l'écran, portée 
 - **AUGURE** *(WRONG MEN — réal. Serge Baloji)* — Rôle : **FIGURANT**
 - **Autres apparitions** — *VICTIME*, *DERNIÈRES LETTRES*, *BWAKANE*
 
----
-
 ## Distinctions et reconnaissance (2026)
-
 - **Festival International KIDOGO KIDOGO (12e édition)** — 2e Prix (*LUSANZO*)
 - **Festival Paradox (2e édition)** — Meilleur film / Top Film Académie (*LUSANZO*)
 - **Académie Festival WOKOVU** — Prix remporté
 - **MBWARAGE** — Distinctions multiples en festivals *(3e trophée présenté en juillet 2026)*
 
----
-
 ## Collaborations et structures
-
 **Réalisateurs et collaborateurs :** NicePatrice, Costanza Nyembo, Dodo Kapend, Victor Mussông, Hervé Pukwe, Serrano Alta, Aldinhom Kayumba, Jolie Kenda, Serge Baloji.
 
-**Maisons de production :**
-`MAMPALA FILM PRODUCTION` · `DOÏKAT PROD` · `INSPIR FILMS` · `GREUP` · `ALTA PRODUCTION` · `WRONG MEN` · `COLLYWOOD PRODUCTION` · `INSPIRAT LAB` · `AMAN PRO` · `HD ONE PRODUCTION`
-
----
+`MAMPALA FILM PRODUCTION` `DOÏKAT PROD` `INSPIR FILMS` `GREUP` `ALTA PRODUCTION` `WRONG MEN` `COLLYWOOD PRODUCTION` `INSPIRAT LAB` `AMAN PRO` `HD ONE PRODUCTION`
 
 ## Présence en ligne
-
 - **Facebook :** Pirès Mahamba
 - **Instagram :** Pirès Mahamba
