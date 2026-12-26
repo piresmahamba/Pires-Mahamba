@@ -12,8 +12,8 @@ Travaillant exclusivement devant la caméra, il s'est d'abord formé avec **MAMP
 
 ## Biographie et parcours
 
-### Jeunesse et débuts (2002–2024)
-Né à Lubumbashi dans le Haut-Katanga, Pirès Mahamba entre dans l'univers du cinéma en **2017** au sein de **MAMPALA FILM PRODUCTION**. Il y acquiert les bases du jeu face caméra et participe à des productions locales et régionales, dont une figuration dans *AUGURE* (WRONG MEN, réalisé par Serge Baloji) ainsi que des apparitions dans *VICTIME*, *DERNIÈRES LETTRES* et *BWAKANE*.
+### Jeunesse et débuts de carrière (2002 à 2017)
+Il fait ses premiers pas à l'âge de **7 ans** au sein de **Canaux Vocaux** à l'église **Jésus le Roc**, une première école musicale qui façonne très tôt son sens du rythme, de l'écoute et de l'expression scénique. Il poursuit ce parcours jusqu'en **2017**, année où il rejoint **MAMPALA FILM PRODUCTION** pour entrer dans le cinéma. Il y acquiert les bases du jeu face caméra et participe à des productions locales et régionales, dont une figuration dans *AUGURE* (WRONG MEN, réalisé par Serge Baloji) ainsi que des apparitions dans *VICTIME*, *DERNIÈRES LETTRES* et *BWAKANE*.
 
 ### Indépendance et affirmation (depuis 2025)
 Le **1er juin 2025**, il choisit d'évoluer comme acteur indépendant afin d'élargir ses collaborations avec des réalisateurs et studios tels que NicePatrice, Costanza Nyembo, Dodo Kapend, Victor Mussông, Hervé Pukwe, Serrano Alta, Aldinhom Kayumba et Jolie Kenda. En parallèle, il fonde la communauté **PMT LE PATRÉON**.
