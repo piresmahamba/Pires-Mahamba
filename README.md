@@ -37,13 +37,13 @@ L'année 2026 marque une visibilité accrue de son travail à l'écran, portée 
 
 ## Filmographie sélective
 
-### Cinéma et séries
+### Films et séries
 - **DÉLIT** *(DOÏKAT PROD — réal. Dodo Kapend)* — Rôle principal : **AGENT FOX** *(tournage principal achevé en octobre 2026)*
 - **BORDERLINE** *(INSPIR FILMS — réal. NicePatrice)* — Rôle principal : **JOHN** *(avant-première au Centre d'art ORION, 27 septembre 2026)*
 - **MBWARAGE** *(INSPIR FILMS — réal. NicePatrice)* — Rôle principal : **Dr. LUKUSA** *(FESCILU MAADINI, avril 2026 ; Centre d'art BIASASA, juillet 2026)*
 - **LUSANZO** *(GREUP — réal. Costanza Nyembo)* — Rôle principal : **ALIAS**
 - **MA FOI** *(ALTA PRODUCTION — réal. Serrano Alta)* — Rôle principal : **ÉMILE**
-- **AUGURE** *(WRONG MEN — réal. Serge Baloji)* — Rôle : **FIGURANT**
+- **AUGURE** *(WRONG MEN — réal. Serge Baloji, 2022)* — Rôle : **FIGURANT**
 - **Autres apparitions** — *VICTIME*, *DERNIÈRES LETTRES*, *BWAKANE*
 
 ## Distinctions et reconnaissance (2026)
@@ -60,4 +60,3 @@ L'année 2026 marque une visibilité accrue de son travail à l'écran, portée 
 ## Présence en ligne
 - **Facebook :** Pirès Mahamba
 - **Instagram :** Pirès Mahamba
-
