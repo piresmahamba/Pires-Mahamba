@@ -4,7 +4,7 @@
 
 # Pirès Mahamba
 
-Acteur de cinéma congolais né le **12 janvier 2002 à Lubumbashi** (République démocratique du Congo). Actif dans l'industrie cinématographique depuis **2017** et indépendant depuis le **1er juin 2025**, il s'impose comme l'un des meilleurs acteurs de sa génération sur la scène cinématographique congolaise.
+Acteur de cinéma originaire de la République démocratique du Congo, né le **12 janvier 2002 à Lubumbashi**. Actif dans l'industrie cinématographique depuis **2017** et indépendant depuis le **1er juin 2025**, il s'impose comme l'un des meilleurs acteurs de sa génération sur la scène cinématographique congolaise.
 
 Travaillant exclusivement devant la caméra, il s'est d'abord formé avec **MAMPALA FILM PRODUCTION** avant de développer une pratique polyvalente, capable d'aborder différents registres dramatiques avec une présence marquée dans des rôles principaux. Fondateur de la communauté **PMT LE PATRÉON**, il inscrit sa démarche sous la devise : *« L'excellence exige l'exigence. »*
 
@@ -60,3 +60,4 @@ L'année 2026 marque une visibilité accrue de son travail à l'écran, portée 
 ## Présence en ligne
 - **Facebook :** Pirès Mahamba
 - **Instagram :** Pirès Mahamba
+
