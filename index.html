@@ -3,186 +3,147 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pirès Mahamba — Biographie et Filmographie</title>
+  <title>Pirès Mahamba — Biographie et filmographie</title>
   <style>
     :root {
       --bg: #0f1115;
-      --surface: #171a21;
-      --surface-soft: #1e232d;
-      --text: #f3f5f8;
-      --muted: #a6b0c2;
+      --card: #171a21;
+      --text: #eef1f6;
+      --muted: #aab2c0;
       --accent: #d4af37;
-      --border: rgba(255, 255, 255, 0.1);
+      --border: #282d38;
     }
 
     * {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }
 
     body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      padding: 24px 16px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
-      padding: 32px 16px;
     }
 
     .container {
       max-width: 860px;
       margin: 0 auto;
-      background: var(--surface);
+      background: var(--card);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 36px 32px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      padding: 32px 24px;
     }
 
-    .header {
+    .hero {
       text-align: center;
       margin-bottom: 28px;
     }
 
-    .portrait {
+    .hero img {
       width: 220px;
-      height: 220px;
-      object-fit: cover;
+      max-width: 100%;
+      height: auto;
       border-radius: 12px;
-      border: 2px solid var(--accent);
-      margin-bottom: 18px;
+      border: 2px solid var(--border);
+      object-fit: cover;
     }
 
     h1 {
-      font-size: 2.2rem;
+      margin: 16px 0 12px;
+      font-size: 2rem;
+      text-align: center;
       letter-spacing: 0.02em;
-      margin-bottom: 8px;
     }
 
     h2 {
+      margin-top: 32px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
       font-size: 1.35rem;
       color: var(--accent);
-      margin: 32px 0 14px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
     }
 
     h3 {
+      margin-top: 22px;
+      margin-bottom: 8px;
       font-size: 1.08rem;
-      margin: 18px 0 8px;
-      color: var(--text);
     }
 
     p {
-      margin-bottom: 14px;
-      color: var(--text);
+      margin: 0 0 14px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 28px 0;
     }
 
     .quote {
       font-style: italic;
-      color: var(--muted);
-    }
-
-    hr {
-      border: none;
-      border-top: 1px solid var(--border);
-      margin: 24px 0;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 12px 0 20px;
-      background: var(--surface-soft);
-      border-radius: 10px;
-      overflow: hidden;
+      margin-top: 12px;
+      font-size: 0.96rem;
     }
 
     th, td {
-      padding: 12px 14px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
       text-align: left;
-      border-bottom: 1px solid var(--border);
       vertical-align: top;
     }
 
     th {
-      width: 34%;
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    tr:last-child td, tr:last-child th {
-      border-bottom: none;
+      width: 32%;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.02);
     }
 
     ul {
-      padding-left: 20px;
-      margin-bottom: 16px;
+      margin: 8px 0 16px;
+      padding-left: 22px;
     }
 
     li {
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
-    .tags {
+    .studios {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 12px;
+      margin-top: 14px;
     }
 
-    .tag {
-      background: var(--surface-soft);
+    .studios code {
+      background: #101318;
       border: 1px solid var(--border);
-      color: var(--muted);
-      padding: 6px 10px;
+      padding: 5px 9px;
       border-radius: 6px;
       font-size: 0.85rem;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    }
-
-    @media (max-width: 600px) {
-      .container {
-        padding: 24px 18px;
-      }
-
-      th, td {
-        display: block;
-        width: 100%;
-      }
-
-      th {
-        padding-bottom: 4px;
-      }
+      color: var(--text);
     }
   </style>
 </head>
 <body>
   <main class="container">
-    <header class="header">
-      <img
-        class="portrait"
-        src="./225165031_1724828604571301_7067582388452406771_n.jpg"
-        alt="Portrait de Pirès Mahamba"
-      />
+    <header class="hero">
+      <img src="./225165031_1724828604571301_7067582388452406771_n.jpg" alt="Portrait de Pirès Mahamba" />
       <h1>Pirès Mahamba</h1>
     </header>
 
     <section>
       <p>
-        Acteur de cinéma originaire de la République démocratique du Congo, né le
-        <strong>12 janvier 2002 à Lubumbashi</strong>. Actif dans l'industrie cinématographique
-        depuis <strong>2017</strong> et indépendant depuis le <strong>1er juin 2025</strong>, il
-        s'impose comme l'un des meilleurs acteurs de sa génération sur la scène cinématographique
-        congolaise.
+        Acteur de cinéma originaire de la République démocratique du Congo, né le <strong>12 janvier 2002 à Lubumbashi</strong>. Actif dans l'industrie cinématographique depuis <strong>2017</strong> et indépendant depuis le <strong>1er juin 2025</strong>, il s'impose comme l'un des meilleurs acteurs de sa génération sur la scène cinématographique congolaise.
       </p>
       <p>
-        Travaillant exclusivement devant la caméra, il s'est d'abord formé avec
-        <strong>MAMPALA FILM PRODUCTION</strong> avant de développer une pratique polyvalente,
-        capable d'aborder différents registres dramatiques avec une présence marquée dans des rôles
-        principaux. Fondateur de la communauté <strong>PMT LE PATRÉON</strong>, il inscrit sa
-        démarche sous la devise :
-        <span class="quote">« L'excellence exige l'exigence. »</span>
+        Travaillant exclusivement devant la caméra, il s'est d'abord formé avec <strong>MAMPALA FILM PRODUCTION</strong> avant de développer une pratique polyvalente, capable d'aborder différents registres dramatiques avec une présence marquée dans des rôles principaux. Fondateur de la communauté <strong>PMT LE PATRÉON</strong>, il inscrit sa démarche sous la devise : <span class="quote">« L'excellence exige l'exigence. »</span>
       </p>
     </section>
 
@@ -191,35 +152,19 @@
     <section>
       <h2>Biographie et parcours</h2>
 
-      <h3>Jeunesse et débuts (2002–2024)</h3>
+      <h3>Jeunesse et débuts de carrière (2002 à 2017)</h3>
       <p>
-        Né à Lubumbashi dans le Haut-Katanga, Pirès Mahamba entre dans l'univers du cinéma en
-        <strong>2017</strong> au sein de <strong>MAMPALA FILM PRODUCTION</strong>. Il y acquiert les
-        bases du jeu face caméra et participe à des productions locales et régionales, dont une
-        figuration dans <em>AUGURE</em> (WRONG MEN, réalisé par Serge Baloji) ainsi que des
-        apparitions dans <em>VICTIME</em>, <em>DERNIÈRES LETTRES</em> et <em>BWAKANE</em>.
+        Il fait ses premiers pas à l'âge de <strong>7 ans</strong> au sein de <strong>Canaux Vocaux</strong> à l'église <strong>Jésus le Roc</strong>, une première école musicale qui façonne très tôt son sens du rythme, de l'écoute et de l'expression scénique. Il poursuit ce parcours jusqu'en <strong>2017</strong>, année où il rejoint <strong>MAMPALA FILM PRODUCTION</strong> pour entrer dans le cinéma. Il y acquiert les bases du jeu face caméra et participe à des productions locales et régionales, dont une figuration dans <em>AUGURE</em> (WRONG MEN, réalisé par Serge Baloji) ainsi que des apparitions dans <em>VICTIME</em>, <em>DERNIÈRES LETTRES</em> et <em>BWAKANE</em>.
       </p>
 
       <h3>Indépendance et affirmation (depuis 2025)</h3>
       <p>
-        Le <strong>1er juin 2025</strong>, il choisit d'évoluer comme acteur indépendant afin
-        d'élargir ses collaborations avec des réalisateurs et studios tels que NicePatrice, Costanza
-        Nyembo, Dodo Kapend, Victor Mussông, Hervé Pukwe, Serrano Alta, Aldinhom Kayumba et Jolie
-        Kenda. En parallèle, il fonde la communauté <strong>PMT LE PATRÉON</strong>.
+        Le <strong>1er juin 2025</strong>, il choisit d'évoluer comme acteur indépendant afin d'élargir ses collaborations avec des réalisateurs et studios tels que NicePatrice, Costanza Nyembo, Dodo Kapend, Victor Mussông, Hervé Pukwe, Serrano Alta, Aldinhom Kayumba et Jolie Kenda. En parallèle, il fonde la communauté <strong>PMT LE PATRÉON</strong>.
       </p>
 
       <h3>Consécration en festivals (2026)</h3>
       <p>
-        L'année 2026 marque une visibilité accrue de son travail à l'écran, portée par des projets
-        salués en festivals : <em>LUSANZO</em> (GREUP, réalisé par Costanza Nyembo), primé au
-        Festival International KIDOGO KIDOGO (2e Prix) et au Festival Paradox (Meilleur film / Top
-        Film Académie), ainsi que <em>MBWARAGE</em> (INSPIR FILMS, réalisé par NicePatrice),
-        distingué à plusieurs reprises (dont un 3e trophée présenté en juillet 2026 et une
-        présentation au FESCILU MAADINI en avril 2026). Sur le plan des longs-métrages et séries,
-        il tient les rôles principaux de JOHN dans <em>BORDERLINE</em> (INSPIR FILMS, réalisé par
-        NicePatrice, avant-première au Centre d'art ORION le 27 septembre 2026) et d'AGENT FOX
-        dans <em>DÉLIT</em> (DOÏKAT PROD, réalisé par Dodo Kapend, tournage principal achevé en
-        octobre 2026).
+        L'année 2026 marque une visibilité accrue de son travail à l'écran, portée par des projets salués en festivals : <em>LUSANZO</em> (GREUP, réalisé par Costanza Nyembo), primé au Festival International KIDOGO KIDOGO (2e Prix) et au Festival Paradox (Meilleur film / Top Film Académie), ainsi que <em>MBWARAGE</em> (INSPIR FILMS, réalisé par NicePatrice), distingué à plusieurs reprises (dont un 3e trophée présenté en juillet 2026 et une présentation au FESCILU MAADINI en avril 2026). Sur le plan des longs-métrages et séries, il tient les rôles principaux de JOHN dans <em>BORDERLINE</em> (INSPIR FILMS, réalisé par NicePatrice, avant-première au Centre d'art ORION le 27 septembre 2026) et d'AGENT FOX dans <em>DÉLIT</em> (DOÏKAT PROD, réalisé par Dodo Kapend, tournage principal achevé en octobre 2026).
       </p>
     </section>
 
@@ -273,51 +218,4 @@
       <ul>
         <li><strong>DÉLIT</strong> <em>(DOÏKAT PROD — réal. Dodo Kapend)</em> — Rôle principal : <strong>AGENT FOX</strong> <em>(tournage principal achevé en octobre 2026)</em></li>
         <li><strong>BORDERLINE</strong> <em>(INSPIR FILMS — réal. NicePatrice)</em> — Rôle principal : <strong>JOHN</strong> <em>(avant-première au Centre d'art ORION, 27 septembre 2026)</em></li>
-        <li><strong>MBWARAGE</strong> <em>(INSPIR FILMS — réal. NicePatrice)</em> — Rôle principal : <strong>Dr. LUKUSA</strong> <em>(FESCILU MAADINI, avril 2026 ; Centre d'art BIASASA, juillet 2026)</em></li>
-        <li><strong>LUSANZO</strong> <em>(GREUP — réal. Costanza Nyembo)</em> — Rôle principal : <strong>ALIAS</strong></li>
-        <li><strong>MA FOI</strong> <em>(ALTA PRODUCTION — réal. Serrano Alta)</em> — Rôle principal : <strong>ÉMILE</strong></li>
-        <li><strong>AUGURE</strong> <em>(WRONG MEN — réal. Serge Baloji, 2022)</em> — Rôle : <strong>FIGURANT</strong></li>
-        <li><strong>Autres apparitions</strong> — <em>VICTIME</em>, <em>DERNIÈRES LETTRES</em>, <em>BWAKANE</em></li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Distinctions et reconnaissance (2026)</h2>
-      <ul>
-        <li><strong>Festival International KIDOGO KIDOGO (12e édition)</strong> — 2e Prix (<em>LUSANZO</em>)</li>
-        <li><strong>Festival Paradox (2e édition)</strong> — Meilleur film / Top Film Académie (<em>LUSANZO</em>)</li>
-        <li><strong>Académie Festival WOKOVU</strong> — Prix remporté</li>
-        <li><strong>MBWARAGE</strong> — Distinctions multiples en festivals <em>(3e trophée présenté en juillet 2026)</em></li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Collaborations et structures</h2>
-      <p>
-        <strong>Réalisateurs et collaborateurs :</strong> NicePatrice, Costanza Nyembo, Dodo Kapend,
-        Victor Mussông, Hervé Pukwe, Serrano Alta, Aldinhom Kayumba, Jolie Kenda, Serge Baloji.
-      </p>
-      <div class="tags">
-        <span class="tag">MAMPALA FILM PRODUCTION</span>
-        <span class="tag">DOÏKAT PROD</span>
-        <span class="tag">INSPIR FILMS</span>
-        <span class="tag">GREUP</span>
-        <span class="tag">ALTA PRODUCTION</span>
-        <span class="tag">WRONG MEN</span>
-        <span class="tag">COLLYWOOD PRODUCTION</span>
-        <span class="tag">INSPIRAT LAB</span>
-        <span class="tag">AMAN PRO</span>
-        <span class="tag">HD ONE PRODUCTION</span>
-      </div>
-    </section>
-
-    <section>
-      <h2>Présence en ligne</h2>
-      <ul>
-        <li><strong>Facebook :</strong> Pirès Mahamba</li>
-        <li><strong>Instagram :</strong> Pirès Mahamba</li>
-      </ul>
-    </section>
-  </main>
-</body>
-</html>
+        <li><strong>MBWARAGE</strong> <em>(INSPIR FILMS — réal. NicePatrice)</em> — Rôle principal : <strong>Dr. LUKUSA</strong> <em>(FESCILU MAADINI, avril 2026 ; Centre d'art BIASASA, juillet 
